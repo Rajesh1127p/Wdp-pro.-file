@@ -1,0 +1,284 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #111, #444, #d4af37);
+  color: #fff;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #d4af37;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #d4af37;
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #d4af37;
+  color: #000;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Services Section */
+.services {
+  padding: 80px 10%;
+  background: #222;
+  text-align: center;
+}
+
+.services h2 {
+  margin-bottom: 40px;
+  color: #d4af37;
+  font-size: 2em;
+}
+
+.service-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card {
+  background: #333;
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #444;
+}
+
+/* Page Content */
+.page {
+  padding: 100px 15%;
+  text-align: center;
+  background: #222;
+}
+
+.page h1 {
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+/* Contact Form */
+.contact-form {
+  max-width: 500px;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1em;
+}
+
+.contact-form button {
+  background: #d4af37;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #fff;
+}
+
+/* Auth Pages */
+.auth {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: #222;
+}
+
+.form-box {
+  background: #333;
+  padding: 40px;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+}
+
+.form-box h1 {
+  margin-bottom: 25px;
+  color: #d4af37;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-box button {
+  width: 100%;
+  background: #d4af37;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: #fff;
+}
+
+.form-box p {
+  margin-top: 15px;
+}
+
+.form-box a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+/* Watches Page */
+.watch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.watch-card {
+  background: #333;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.watch-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.watch-card h3 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.watch-card p {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.sale-price {
+  color: #ff5555;
+  font-weight: bold;
+}
+
+.watch-card:hover {
+  transform: translateY(-8px);
+  background: #444;
+}
+
+.watch-card.out-of-stock img {
+  opacity: 0.6;
+}
+
+.watch-card .btn[disabled] {
+  background: #555;
+  color: #aaa;
+  cursor: not-allowed;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #aaa;
+  font-size: 0.9em;
+}

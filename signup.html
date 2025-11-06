@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up | TimeCraft Watch Workshop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">⌚ TimeCraft</div>
+    <nav>
+      <ul>
+       
+      </ul>
+    </nav>
+  </header>
+
+  <section class="auth">
+    <div class="form-box">
+      <h1>Create Account</h1>
+      <form id="signupForm">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 TimeCraft Watch Workshop | Designed with ❤️ by You</p>
+  </footer>
+
+  <script>
+    // Redirect to home after sign up
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // stop form from submitting
+      alert("Account created successfully! Redirecting to Home...");
+      window.location.href = "index.html"; // go to home
+    });
+  </script>
+
+</body>
+</html>
